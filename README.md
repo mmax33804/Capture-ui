@@ -11,10 +11,6 @@
   <img src="https://img.shields.io/badge/ZERO%20CLOUD-100%25%20LOCAL-15803D?style=for-the-badge" alt="100% Local" />
 </p>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/0126a5c0-c5c2-4060-a6d9-92f082a8360f" alt="UI Capture Banner" width="100%" style="max-width: 820px; border-radius: 8px;" />
-</p>
-
 <h3>Скриншоты, обрезка с лупой, адаптив 2× Retina и разбор дизайн-системы — в одном расширении.</h3>
 
 
