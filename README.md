@@ -12,8 +12,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/banner.png" alt="UI Capture Banner" width="760" />
+  <img src="https://github.com/user-attachments/assets/0126a5c0-c5c2-4060-a6d9-92f082a8360f" alt="UI Capture Banner" width="100%" style="max-width: 820px; border-radius: 8px;" />
 </p>
+
 
 > **Инструмент для дизайнеров и разработчиков:** точный захват UI-элементов, обрезка с лупой 2×, полная склейка страниц (PNG / Split 4K / PDF), адаптивные скриншоты Mobile + Tablet в 2× Retina, Image Drop и инспектор цветов и шрифтов — полностью локально, без серверов и телеметрии.
 
